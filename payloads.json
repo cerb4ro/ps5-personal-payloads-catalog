@@ -156,6 +156,19 @@
       "last_update": "2026-11-25",
       "checksum": "b16392c6f53398f053bddf01026bde723aff46fe285e7ca616a819de4dc2f7cf",
       "details_url": "https://raw.githubusercontent.com/porhe911/App-Title/main/README.md"
+    },
+    {
+      "id": "fenix46-kstuff-ng-14.xx",
+      "name": "kstuff-ng-14.xx",
+      "description": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)",
+      "filename": "kstuff.elf",
+      "version": "0.1.4",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.4/kstuff.elf",
+      "author": "Fenix46",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx",
+      "last_update": "2026-12-25",
+      "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9",
+      "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md"
     }
   ]
 }
