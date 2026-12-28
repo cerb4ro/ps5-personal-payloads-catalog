@@ -174,13 +174,13 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-14.0.12.elf",
-      "version": "14.0.12",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf",
+      "filename": "ps5upload-14.0.13.elf",
+      "version": "14.0.13",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-14.0.13.elf",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
       "last_update": "2026-12-27",
-      "checksum": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b",
+      "checksum": "734e4ad7fc15947116be39bf88bbf69c24166577e6532a0a02330e647219985e",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md"
     },
     {
@@ -208,6 +208,19 @@
       "last_update": "2026-12-27",
       "checksum": "a3afdfca31cf081b0ff9643d6f1944b264168854d8a22241ac92a454c801e14c",
       "details_url": "https://raw.githubusercontent.com/lowbit/leonida-enhanced-edition/main/README.md"
+    },
+    {
+      "id": "pharaoh2k-kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k",
+      "description": "",
+      "filename": "kstuff-ng-p2k-1.06.1.elf",
+      "version": "1.06-p2k.1",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.1/kstuff-ng-p2k-1.06.1.elf",
+      "author": "Pharaoh2k",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
+      "last_update": "2026-12-27",
+      "checksum": "1f534836ca24a13cd904f239e2c197313e72277a782441e849c74e952f722b76",
+      "details_url": "https://raw.githubusercontent.com/Pharaoh2k/kstuff-ng-p2k/main/README.md"
     }
   ]
 }
