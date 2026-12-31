@@ -221,6 +221,19 @@
       "last_update": "2026-12-29",
       "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d",
       "details_url": "https://raw.githubusercontent.com/Pharaoh2k/kstuff-ng-p2k/main/README.md"
+    },
+    {
+      "id": "0xflan-flan-saves",
+      "name": "flan-saves",
+      "description": "Save editor for PS5 and PS4 saves that runs on the console. Firmware 14.42.",
+      "filename": "flan-saves.elf",
+      "version": "1.6.1",
+      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.6.1/flan-saves.elf",
+      "author": "0xFlan",
+      "source": "https://github.com/0xFlan/flan-saves",
+      "last_update": "2026-12-30",
+      "checksum": "a09ce06c4a84f44b69f60e3a723d75651d69cd4bcd8d498be309f8cf1de1ab4b",
+      "details_url": "https://raw.githubusercontent.com/0xFlan/flan-saves/main/README.md"
     }
   ]
 }
