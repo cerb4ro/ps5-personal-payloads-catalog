@@ -67,19 +67,6 @@
       "details_url": "https://raw.githubusercontent.com/notmaj0r/ProsperoMgr/main/README.md"
     },
     {
-      "id": "gangouskhan-ps5-restart-dashboard",
-      "name": "ps5-restart-dashboard",
-      "description": "Remote dashboard recovery payload for PS5 Payload Manager",
-      "filename": "restart-dashboard-v0.1.0.elf",
-      "version": "0.1.0",
-      "url": "https://github.com/gangouskhan/ps5-restart-dashboard/releases/download/v0.1.0/restart-dashboard-v0.1.0.elf",
-      "author": "gangouskhan",
-      "source": "https://github.com/gangouskhan/ps5-restart-dashboard",
-      "last_update": "2026-11-29",
-      "checksum": "733da8137d703ef49e1da94f670eb9bb5bbe2e12df3d8b7ddcc13bd526bbef51",
-      "details_url": "https://raw.githubusercontent.com/gangouskhan/ps5-restart-dashboard/main/README.md"
-    },
-    {
       "id": "atreus04-gg-ps5tailscale",
       "name": "ps5tailscale",
       "description": "PS5 instance of tailscale",
