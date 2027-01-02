@@ -136,12 +136,12 @@
       "name": "nexHEN-PS5",
       "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
       "filename": "nexHEN-PS5.elf",
-      "version": "1.50",
-      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+      "version": "2.00",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf",
       "author": "ItsJokerZz",
       "source": "https://github.com/ItsJokerZz/nexHEN",
-      "last_update": "2026-12-25",
-      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "last_update": "2027-01-02",
+      "checksum": "68c074a08ac87c850c8e875e790798c7efc0d2e5a5e39e26e298f558e4e0aa8e",
       "details_url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/release/README.md"
     },
     {
@@ -214,12 +214,12 @@
       "name": "flan-saves",
       "description": "Save editor for PS5 and PS4 saves that runs on the console. Firmware 14.42.",
       "filename": "flan-saves.elf",
-      "version": "1.7.1",
-      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.7.1/flan-saves.elf",
+      "version": "1.7.2",
+      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.7.2/flan-saves.elf",
       "author": "0xFlan",
       "source": "https://github.com/0xFlan/flan-saves",
-      "last_update": "2026-12-31",
-      "checksum": "436a1c8ec025ff66668fc2512f8cff5142eca97933bb2aa6a147fc7975c9229e",
+      "last_update": "2027-01-01",
+      "checksum": "62a4ef84aa9fab52415935a34e200ef5cbd2283b30ea71ca97baa902cd7974c6",
       "details_url": "https://raw.githubusercontent.com/0xFlan/flan-saves/main/README.md"
     },
     {
